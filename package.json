@@ -1,6 +1,6 @@
 {
   "name": "keykalimba",
-  "version": "2.6.2",
+  "version": "2.6.3",
   "license": "AGPL-3.0",
   "type": "module",
   "scripts": {
@@ -35,6 +35,7 @@
   "overrides": {
     "serialize-javascript": ">=7.0.5",
     "esbuild": "^0.28.1",
-    "postcss": "^8.5.25"
+    "postcss": "^8.5.25",
+    "glob": "^14.0.6"
   }
 }
